@@ -1,26 +1,19 @@
 ### Hi there 👋
 
-I'm Samuel Ashkenas, I am a "Full Stack Developer" but thats slightly stretching the definition. I live in New York City and go to Brooklyn Technical High School.  I know: Python, C#, Javascript, CSS. I hope to learn more in the future and so I can start to work on more serious project that may effect the world. I am not a fan of php but I still have old projects that use it that are in my repos. 
-<!--**As of writing this I am 14 and will be until April 10th 2021.**-->
+I'm Sam Ashkenas-Demarco, a mechanical engineering student at Binghamton University. I used to write a lot of code. These days I mostly work in CAD and on test stands, but I'm starting to build a few projects again.
 
-Here is my Technical Info:
+- 🚀 **Chief Scientist, AeroBing Rocketry**: propulsion and structural design for a spaceshot sustainer stage, and I run the materials sub-team
+- 🔬 **Undergraduate research intern**: materials selection research at Binghamton
+- 🎯 **Next up**: a master's in aerospace engineering, concentrating on propulsion
+- 🗽 From Queens, NY
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="center" height="250" width="512" src="https://github-readme-stats.vercel.app/api?username=SamAsh11414&show_icons=true&theme=dracula&count_private=true" />
-    <img align="center" height="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamAsh11414&hide=CSS,SCSS&langs_count=6&theme=dracula">
-</div>
-</a>
-<!--
-**SamAsh11414/SamAsh11414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### About these repos
 
-Here are some ideas to get you started:
+Most of what's here is from my high school years at Brooklyn Tech, when I was coding constantly in Python, C#, JavaScript, CSS, and some PHP I'm not proud of. I've been a lot less active since then, but I'm getting back into it with a couple of new projects, so keep an eye out.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=SamAsh11414&show_icons=true&theme=dracula&count_private=true" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamAsh11414&hide=CSS,SCSS&langs_count=6&theme=dracula&layout=compact" />
+  </a>
+</p>
